@@ -1,0 +1,52 @@
+.background {
+  -fx-background-color: #ECEFF1;
+}
+.button {
+  -fx-background-color:#ECEFF1;
+  -fx-border-color: #546E7A;
+  -fx-border-radius: 10.0px;
+  -fx-background-radius: 10.0px;
+}
+
+.button:hover {
+  -fx-background-color: #CFD8DC;
+}
+
+.button:pressed {
+  -fx-background-color: #B0BEC5;
+  -fx-border-color: #37474F;
+}
+
+.display {
+  -fx-background-color: #ECEFF1;
+  -fx-border-color: #546E7A;
+  -fx-border-radius: 10.0px;
+  -fx-background-radius: 10.0px;
+}
+
+.display:focused {
+  -fx-background-color: #CFD8DC;
+  -fx-border-color: #37474F;
+}
+
+.result {
+	-fx-background-color: #37474F;
+	-fx-border-color: #546E7A;
+	-fx-border-radius: 10.0px;
+	-fx-background-radius: 10.0px;
+	-fx-text-fill: white;
+}
+
+.history {
+	-fx-background-color: #ECEFF1;
+  -fx-border-color: #546E7A;
+  -fx-border-radius: 10.0px;
+  -fx-background-radius: 10.0px;
+}
+
+.list-view .list-cell:even {
+  -fx-background-color: #ECEFF1;
+}
+.list-view .list-cell:odd {
+	-fx-background-color: #CFD8DC;
+}

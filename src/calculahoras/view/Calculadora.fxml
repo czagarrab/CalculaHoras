@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="566.0" styleClass="background" stylesheets="@main.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="calculahoras.App">
+   <children>
+      <Button layoutX="11.0" layoutY="224.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="1" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="250.0" />
+      <Button layoutX="70.0" layoutY="223.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="2" AnchorPane.leftAnchor="70.0" AnchorPane.topAnchor="250.0" />
+      <Button layoutX="129.0" layoutY="223.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="3" AnchorPane.leftAnchor="130.0" AnchorPane.topAnchor="250.0" />
+      <Button layoutX="11.0" layoutY="174.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="4" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="190.0" />
+      <Button layoutX="70.0" layoutY="173.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="5" AnchorPane.leftAnchor="70.0" AnchorPane.topAnchor="190.0" />
+      <Button layoutX="129.0" layoutY="173.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="6" AnchorPane.leftAnchor="130.0" AnchorPane.topAnchor="190.0" />
+      <Button layoutX="10.0" layoutY="124.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="7" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="130.0" />
+      <Button layoutX="70.0" layoutY="124.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="8" AnchorPane.leftAnchor="70.0" AnchorPane.topAnchor="130.0" />
+      <Button layoutX="129.0" layoutY="124.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="9" AnchorPane.leftAnchor="130.0" AnchorPane.topAnchor="130.0" />
+      <TextField fx:id="hourDisplay" alignment="CENTER" editable="false" layoutX="11.0" layoutY="14.0" onKeyPressed="#handleKeyboard" onMouseClicked="#handleTextField" prefHeight="50.0" prefWidth="125.0" styleClass="display" AnchorPane.topAnchor="10.0">
+         <font>
+            <Font name="Lucida Console" size="20.0" />
+         </font>
+      </TextField>
+      <Button layoutX="10.0" layoutY="70.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="C" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="70.0" />
+      <Button layoutX="190.0" layoutY="190.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="116.0" prefWidth="94.0" text="+" AnchorPane.leftAnchor="190.0" AnchorPane.topAnchor="190.0">
+         <font>
+            <Font name="Lucida Console" size="25.0" />
+         </font></Button>
+      <Button layoutX="10.0" layoutY="310.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="0" />
+      <Button layoutX="188.0" layoutY="70.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="116.0" prefWidth="94.0" text="-" AnchorPane.leftAnchor="190.0" AnchorPane.topAnchor="70.0">
+         <font>
+            <Font name="Lucida Console" size="43.0" />
+         </font></Button>
+      <Button layoutX="70.0" layoutY="74.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="AC" AnchorPane.leftAnchor="70.0" AnchorPane.topAnchor="70.0" />
+      <Button layoutX="70.0" layoutY="310.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="115.0" text="00" />
+      <Button layoutX="129.0" layoutY="74.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="55.0" text="&lt;" AnchorPane.leftAnchor="130.0" AnchorPane.topAnchor="70.0" />
+      <TextField fx:id="minDisplay" alignment="CENTER" editable="false" layoutX="148.0" layoutY="10.0" onKeyPressed="#handleKeyboard" onMouseClicked="#handleTextField" prefHeight="50.0" prefWidth="62.0" styleClass="display">
+         <font>
+            <Font name="Lucida Console" size="20.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="secDisplay" alignment="CENTER" editable="false" layoutX="222.0" layoutY="10.0" onKeyPressed="#handleKeyboard" onMouseClicked="#handleTextField" prefHeight="50.0" prefWidth="62.0" styleClass="display">
+         <font>
+            <Font name="Lucida Console" size="20.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="result" alignment="CENTER" editable="false" layoutX="290.0" layoutY="10.0" onKeyPressed="#handleKeyboard" prefHeight="50.0" prefWidth="272.0" styleClass="result" text="0:00:00">
+         <font>
+            <Font name="Lucida Console" size="25.0" />
+         </font></TextField>
+      <ListView id="list-view" fx:id="listView" layoutX="290.0" layoutY="70.0" onKeyPressed="#handleKeyboard" prefHeight="296.0" prefWidth="272.0" styleClass="history" />
+      <Text layoutX="134.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text=":">
+         <font>
+            <Font name="Lucida Console" size="29.0" />
+         </font>
+      </Text>
+      <Text layoutX="207.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text=":">
+         <font>
+            <Font name="Lucida Console" size="29.0" />
+         </font>
+      </Text>
+      <Label alignment="CENTER_RIGHT" contentDisplay="RIGHT" layoutY="370.0" prefHeight="29.0" prefWidth="554.0" text="Desarrollado por:  CZB" textFill="#000000" textOverrun="CENTER_ELLIPSIS">
+         <font>
+            <Font name="Lucida Console" size="13.0" />
+         </font>
+      </Label>
+      <Button layoutX="190.0" layoutY="310.0" mnemonicParsing="false" onAction="#handleOnAnyButtonClicked" onKeyPressed="#handleKeyboard" prefHeight="55.0" prefWidth="94.0" text="=">
+         <font>
+            <Font name="Lucida Console" size="31.0" />
+         </font></Button>
+   </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</AnchorPane>
